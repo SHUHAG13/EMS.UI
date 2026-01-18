@@ -9,7 +9,7 @@ import { DesignationComponent } from './designation-component/designation-compon
 
 export const routes: Routes = [
     {path:'',redirectTo:'login',pathMatch:'full'},
-    {path:'login',component:Login}
+    {path:'login',component:Login},
     {
         path:'',
         component:Header,
